@@ -8,6 +8,8 @@ import Services from "./components/sections/Services";
 import Certifications from "./components/sections/Certifications";
 import Contact from "./components/sections/Contact";
 import Footer from "./components/layout/Footer"
+import Hobbies from "./components/sections/Hobbies";
+
 
 const App = () => {
   return (
@@ -21,7 +23,9 @@ const App = () => {
       <Projects />
       <Services />
       <Certifications />
+      <Hobbies />
       <Contact />
+
     </main>
 
     <Footer />
