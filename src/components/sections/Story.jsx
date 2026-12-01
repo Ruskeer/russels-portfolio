@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useState } from 'react';
+
 import {
   Quote, Database, Table2, FileText, Sparkles, GitBranch,
   Flag, Target, Eye, Rocket, Gauge, Gem, ShieldCheck, Scale,
@@ -29,6 +30,7 @@ const beyond = [
 ];
 
 const Story = () => {
+  const [open, setOpen] = useState(false);
   return (
     <section id="story" className="relative py-20 bg-black overflow-hidden">
       <div className="absolute inset-0 overflow-hidden">
@@ -73,10 +75,13 @@ const Story = () => {
 
           <FadeIn delayed={150}>
             <div className="relative">
-              {/* Add your photo later: put it in public/images/story.jpg */}
-              <div className="aspect-4/3 rounded-3xl overflow-hidden border border-white/10 bg-linear-to-br from-primary/20 to-white/5">
+              
+              <div
+                onClick={() => setOpen(true)}
+                className="aspect-4/3 rounded-3xl overflow-hidden border border-white/10 bg-linear-to-br from-primary/20 to-white/5 cursor-zoom-in"
+            >
                 <img
-                  src="/images/story.jpg"
+                  src="/images/PC_SETUP.jpg"
                   alt="Russel at work"
                   className="w-full h-full object-cover"
                   onError={(e) => { e.currentTarget.style.display = 'none'; }}
@@ -199,6 +204,18 @@ const Story = () => {
           </div>
         </FadeIn>
       </div>
+      {open && (
+        <div
+            onClick={() => setOpen(false)}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-md p-4 cursor-zoom-out"
+        >
+            <img
+            src="/images/PC_SETUP.jpg"
+            alt="Russel at work"
+            className="max-w-full max-h-[90vh] rounded-2xl shadow-2xl"
+            />
+        </div>
+     )}
     </section>
   );
 };
