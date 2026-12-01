@@ -9,7 +9,7 @@ import Certifications from "./components/sections/Certifications";
 import Contact from "./components/sections/Contact";
 import Footer from "./components/layout/Footer"
 import Hobbies from "./components/sections/Hobbies";
-
+import Story from "./components/sections/Story";
 
 const App = () => {
   return (
@@ -18,6 +18,7 @@ const App = () => {
 
     <main>
       <Hero />
+      <Story />
       <About />
       <Skills />
       <Projects />
