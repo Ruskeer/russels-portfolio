@@ -50,9 +50,10 @@ const Story = () => {
               </h2>
               <div className="space-y-4 text-white/60 leading-relaxed">
                 <p>
-                    I studied Information Technology at FEU Alabang, where I learned to build websites and apps.
-                    Along the way I found that I enjoy the organized side of work just as much: spreadsheets,
-                    trackers and keeping things in order.
+                    I studied Information Technology at FEU Alabang, where I learned to build websites, apps and a few related IT fields.
+                    I'm glad I did, but along the way I found that coding alone didn't fit me. What I enjoy most
+                    is the organized side of work: spreadsheets, trackers and keeping things in order. That's why
+                    I chose to build my career as a virtual assistant.
                 </p>
                 <p>
                     I completed a 1,040-hour virtual assistant internship at Ollopa, where I worked on CRM,
